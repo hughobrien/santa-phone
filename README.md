@@ -15,11 +15,11 @@ Both clips below use synthetic callers routed live through `santa-phone`'s Audio
 
 ### Rotary telephone
 
-This project runs on a **1954 Western Electric / Bell System Model 500** black rotary dial desk phone (commonly available on eBay or antique shops for ~$30–$60). Any Western Electric 500, 2500, or standard POTS handset works.
+This project runs on a **1954 Western Electric / Bell System Model 500** black rotary dial desk phone (commonly available on eBay or antique shops for about $30–$60). Any Western Electric 500, 2500, or standard POTS handset works.
 
 ### Analog Telephone Adapter (ATA)
 
-The handset plugs into a **Grandstream HT802** (2-FXS port, ~$45 on Amazon or VoIP suppliers). The single-port **Grandstream HT801** (~$35–$40) is functionally identical for one phone.
+The handset plugs into a **Grandstream HT802** (2-FXS port, about $45 on Amazon or VoIP suppliers). The single-port **Grandstream HT801** (about $35–$40) is functionally identical for one phone.
 
 - **Why Grandstream HT801/HT802:** They support **both** `Offhook Auto-Dial` (lifting the handset dials the Santa extension immediately — essential for young children who cannot dial yet) **and** native **rotary pulse dialing**, plus a 3-REN ringer circuit strong enough to drive a 1950s electromechanical bell.
 - **Other compatible ATAs:** Cisco/Linksys SPA112 or ATA191 and Poly/Obihai OBi200/OBi300 work for off-hook hotline dialing (for example Cisco dialplan `(<:2512>S0)`), though most modern non-Grandstream ATAs do not natively decode rotary pulse dialing.
