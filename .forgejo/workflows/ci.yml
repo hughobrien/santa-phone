@@ -1,0 +1,14 @@
+# cycle: runs on every PR and push to main and by hand; the shared ci gate (lint, tests, NixOS module evaluation)
+name: ci
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  ci:
+    uses: hughobrien/ci/.forgejo/workflows/ci.yml@main
+    secrets: inherit
