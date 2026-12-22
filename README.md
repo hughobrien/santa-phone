@@ -4,6 +4,13 @@ Asterisk AudioSocket bridge to Google's Gemini Live Interactions API (`gemini-li
 
 ![1954 Western Electric Model 500 rotary telephone](docs/western-electric-500.jpg)
 
+## Sample recordings
+
+Both clips below use synthetic callers routed live through `santa-phone`'s AudioSocket TCP bridge, `gemini-live-1` (`en-us-podcaster-1`), and 8 kHz POTS band-pass audio (300–3400 Hz) so they reflect what the handset actually sounds like:
+
+- [Sample 1: Calling Santa (MP3, 42s)](docs/sample-santa-call.mp3) — a fictional child ("Alex") asks for a red fire truck and a toy robot, and `santa-phone` summarizes the call into `memory.md` after hangup.
+- [Sample 2: Admin override recall (MP3, 23s)](docs/sample-admin-override.mp3) — a second call triggers an optional `"admin override"` prompt rule that drops the Santa affectations into a flat diagnostic tone and reads back Alex's wish list from `memory.md`.
+
 ## Hardware
 
 ### Rotary telephone
